@@ -22,6 +22,17 @@
       "CM": "Candidate Master",
       "WCM": "Woman Candidate Master",
       "M": "Master"
+    },
+    "valid_icons": {
+      "DIAMOND": "Diamond Membership",
+      "PLATINUM": "Platinum Membership",
+      "GOLD": "Gold Membership",
+      "STAFF": "Chess.com Staff",
+      "NO_ADS": "No Ads",
+      "BASIC": "Basic"
     }
+  },
+  "icons": {
+    "PrathxmChesss": "DIAMOND"
   }
 }
